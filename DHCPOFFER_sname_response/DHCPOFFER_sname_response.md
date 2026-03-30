@@ -181,3 +181,9 @@ The pcap file can be used directly with `suricata -r logs/sname_caseB.pcap` to v
 - CVE-2024-3661: TunnelVision — DHCP Option 121 routing injection (same attack class)
 - Suricata DHCP Parser: https://docs.suricata.io/en/latest/rules/dhcp-keywords.html
 - Suricata EVE JSON: https://docs.suricata.io/en/latest/output/eve/eve-json-output.html
+
+## 8. Related Reports
+
+- **This repository**: https://github.com/APEvul-cyber/DHCP_suricata_vul
+- Verified client-side impact (BusyBox udhcpc): https://github.com/APEvul-cyber/DHCP_busybox_vul
+- Same detection gap — Snort: https://github.com/APEvul-cyber/DHCP_snort_vul
